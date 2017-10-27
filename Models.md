@@ -1,6 +1,6 @@
 This is the model of our data:
 
-![](https://i.imgur.com/cK8Z6Uc.png)
+![](https://i.imgur.com/L8jr32r.png)
 Books
 * Title (string)
 * ISBN (int) (PK)

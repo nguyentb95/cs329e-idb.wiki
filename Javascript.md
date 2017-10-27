@@ -1,0 +1,2 @@
+To create the model pages, a standard HTML table was supplemented with a Javascript function that serves to make the table sortable. This javascript file was sourced from http://freepages.genealogy.rootsweb.ancestry.com/~gearyfamily/expression-web/sort-table.html
+The javascript call was done by adding the sorttable class to the standard HTML table after including a script tag that used the Flask URL generator to source the script from the static directory.

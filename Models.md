@@ -1,4 +1,6 @@
 This is the model of our data:
+
+![](https://i.imgur.com/cK8Z6Uc.png)
 Books
 * Title (string)
 * ISBN (int) (PK)
@@ -6,15 +8,19 @@ Books
 * Publisher (string)
 * Pages (int)
 * YearPublished (int)
+
 Author
 * Name (string) (PK)
 * BirthDate (date) (PK)
 * DeathDate (date)
 * Country (string)
 * Male (boolean)
+
 Publisher
-* Name (string) (PK)
+Name (string) (PK)
 * ParentCompany (string)
 * ParentCountry (string)
 * YearEstablished (int)
 * HQCity (string)
+
+

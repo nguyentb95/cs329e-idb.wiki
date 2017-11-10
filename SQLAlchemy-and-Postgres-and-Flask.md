@@ -1,3 +1,6 @@
 To create the database, SQLAlchemy and Postgres were used through Python to create models that represented relational databses. 
 Postgres is a version of the SQL relational database that works particularly well with the SQLAlchemy python interface that we used. It uses many of the standard SQL commands, but also includes key features like “upserts”, a new invention of Postgres 9.2. An “upsert” allows the database to attempt to insert a new row, detect a conflict if the row is already present, and update the row in the case of that error. Session.query was used to pull data from these databases, and passed through render_template in Flask to generate HTML for the webpage. 
 A model represents how the data relates to each other, such as Books having Authors and Publishers. This also includes the additional information that doesn’t necessarily relate to other pages, such as the date published and the description. 
+
+
+By using Flask’s {{ }} and control {% %} operators, we were able to populate our pages with data. In our HTML code, {{ }} was used to pull data from Python, and {% %} allowed us to use logic on HTML and python code to generate webpages. 
